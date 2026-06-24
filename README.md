@@ -1,0 +1,2 @@
+# ollama
+calma pai
